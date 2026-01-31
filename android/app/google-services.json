@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "608991851129",
+    "project_id": "w4-nonlanee",
+    "storage_bucket": "w4-nonlanee.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:608991851129:android:25008e3b187c46469b9aa8",
+        "android_client_info": {
+          "package_name": "com.example.w4_nonlanee"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAuZMlRSX2BEuQUtKCyI_ZKBYjLF2F91fc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
